@@ -218,6 +218,20 @@ h1{letter-spacing:-.045em} h2{letter-spacing:-.035em}
 .lt img{max-height:100%;max-width:100%;object-fit:contain}
 .xp .note{margin-top:22px}
 @media (max-width:760px){.lt{height:84px;width:160px;padding:12px 16px}}
+.cwall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.cw{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:26px 24px 20px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+.cw:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 18px 40px rgba(94,36,112,.12)}
+.cw .lb{height:96px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.cw .lb img{max-height:78px;max-width:86%;object-fit:contain}
+.cw .m{border-top:1px solid var(--line);padding-top:13px;margin-top:auto}
+.cw .ct{font-weight:800;font-size:15px;color:var(--white);font-family:'Outfit','Inter',sans-serif}
+.cw .ch{font-size:13px;color:var(--mute);margin-top:3px}
+.cw .st{position:absolute;top:16px;right:16px;display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2E9E5B;background:#EAFAF0;border:1px solid #C7ECD5;padding:4px 9px;border-radius:999px}
+.cw .st i{width:6px;height:6px;border-radius:50%;background:#2E9E5B;display:inline-block}
+.cw .nw{position:absolute;top:16px;left:16px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:4px 9px;border-radius:6px}
+.cw.new .st{top:40px}
+@media (max-width:860px){.cwall{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.cwall{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.lmarq .tr{animation:none;width:auto;justify-content:center;padding:0 16px}.lmarq .tr>.lg{flex-wrap:wrap;justify-content:center}.lmarq .tr>.lg+.lg{display:none}.lmarq{-webkit-mask-image:none;mask-image:none}.marq .tr>.mq+.mq{display:none}.marq .tr{width:auto;justify-content:center;flex-wrap:wrap}.marq .mq{flex-wrap:wrap;justify-content:center;gap:18px 28px;padding:0 16px}}
 
 @media (max-width:980px){.hgrid{grid-template-columns:1fr}.orbit{transform:scale(.8);margin:-40px auto -50px}}
@@ -354,6 +368,20 @@ main{overflow-x:hidden}@supports (overflow:clip){main{overflow-x:clip}}
 <div class="facts"><div><b>9+ years</b><span>in e-commerce and quick commerce</span></div><div><b>15+</b><span>platforms in India and abroad</span></div><div><b>₹100 Cr+</b><span>category P&amp;L owned</span></div><div><b>25+</b><span>marketplaces run at one brand</span></div></div></div>
 <div class='lmarq'><div class='tr'><div class='lg'><div class='lt '><img src='/logo-organic-india.png' alt='Organic India' loading='lazy'></div><div class='lt '><img src='/logo-tata-consumer.png' alt='Tata Consumer Products' loading='lazy'></div><div class='lt '><img src='/logo-reliance-retail.png' alt='Reliance Retail' loading='lazy'></div><div class='lt '><img src='/logo-netmeds.png' alt='Netmeds' loading='lazy'></div><div class='lt '><img src='/logo-emami.png' alt='Emami' loading='lazy'></div></div><div class='lg'><div class='lt '><img src='/logo-organic-india.png' alt='Organic India' loading='lazy'></div><div class='lt '><img src='/logo-tata-consumer.png' alt='Tata Consumer Products' loading='lazy'></div><div class='lt '><img src='/logo-reliance-retail.png' alt='Reliance Retail' loading='lazy'></div><div class='lt '><img src='/logo-netmeds.png' alt='Netmeds' loading='lazy'></div><div class='lt '><img src='/logo-emami.png' alt='Emami' loading='lazy'></div></div></div></div><div style="height:18px"></div><div class='lmarq rev'><div class='tr'><div class='lg'><div class='lt '><img src='/logo-axiom.png' alt='Axiom Ayurveda' loading='lazy'></div><div class='lt '><img src='/logo-alofrut.png' alt='AloFrut' loading='lazy'></div><div class='lt dk'><img src='/logo-3rd-degree.png' alt='3rd Degree energy drink' loading='lazy'></div><div class='lt '><img src='/logo-ditvi.png' alt='Ditvi Exports' loading='lazy'></div><div class='lt '><img src='/logo-company-b.png' alt='' loading='lazy'></div></div><div class='lg'><div class='lt '><img src='/logo-axiom.png' alt='Axiom Ayurveda' loading='lazy'></div><div class='lt '><img src='/logo-alofrut.png' alt='AloFrut' loading='lazy'></div><div class='lt dk'><img src='/logo-3rd-degree.png' alt='3rd Degree energy drink' loading='lazy'></div><div class='lt '><img src='/logo-ditvi.png' alt='Ditvi Exports' loading='lazy'></div><div class='lt '><img src='/logo-company-b.png' alt='' loading='lazy'></div></div></div></div>
 <div class="wrap"><p class="note">Companies and brands where members of our team have worked. Logos are trademarks of their owners and do not imply endorsement.</p></div></section>
+
+<section class="xp"><div class="wrap">
+<div class="head"><div class="kick">Our clients</div><h2>Brands we're actively <span class="c">scaling</span></h2>
+<p class="lead">The brands that trust us to run and grow their online business — from India's marketplaces and 10&#8209;minute quick commerce to Europe, the Middle East &amp; Africa. <b>Scale&#8209;up in progress, detailing done right.</b></p></div>
+<div class="cwall">
+<div class="cw"><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-aggarwal.png" alt="Aggarwal Namkeen" loading="lazy"></div><div class="m"><div class="ct">FMCG · Snacks</div><div class="ch">Full E-com &amp; Quick-com</div></div></div>
+<div class="cw"><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-maharishi.png" alt="Maharishi Ayurveda" loading="lazy"></div><div class="m"><div class="ct">Ayurveda · Wellness</div><div class="ch">Full E-com &amp; Quick-com</div></div></div>
+<div class="cw"><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-careswipe.png" alt="Careswipe" loading="lazy"></div><div class="m"><div class="ct">Personal Care</div><div class="ch">Full E-com &amp; Quick-com</div></div></div>
+<div class="cw"><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-softtouch.png" alt="Softtouch" loading="lazy"></div><div class="m"><div class="ct">Hygiene · Tissue</div><div class="ch">Full E-com &amp; Quick-com</div></div></div>
+<div class="cw"><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-reenaya.png" alt="Reenaya" loading="lazy"></div><div class="m"><div class="ct">Skincare · Beauty</div><div class="ch">Full E-com &amp; Quick-com</div></div></div>
+<div class="cw new"><div class="nw">New</div><div class="st"><i></i>Scaling</div><div class="lb"><img src="/client-blaupunkt.png" alt="Blaupunkt" loading="lazy"></div><div class="m"><div class="ct">Electronics</div><div class="ch">Europe, Middle East &amp; Africa</div></div></div>
+</div>
+<p class="note">Live client engagements managed by Growth Labs Consulting. Logos are trademarks of their respective owners.</p>
+</div></section>
 
 <section style="padding-top:20px"><div class="wrap">
 <div class="head"><div class="kick">How we think</div><h2>Three things we <span class="c">believe</span></h2></div>
